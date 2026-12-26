@@ -1,6 +1,6 @@
 # B-WISENet
 
-B-WISENet is a PyTorch model for channel estimation in massive MIMO-OFDM systems. It uses 34,935 trainable parameters to refine 32 selected beams across base-station arrays with 64, 128, or 256 antennas.
+B-WISENet is a PyTorch model for channel estimation in massive MIMO-OFDM systems. It uses 34,935 trainable parameters to refine 32 selected beams across base-station arrays with 64, 128, or 256 antennas. (We will update detailly after accepted)
 
 ## Dataset
 
